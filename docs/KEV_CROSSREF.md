@@ -4,7 +4,7 @@ Which SKELETONKEY modules cover CVEs that CISA has observed exploited
 in the wild per the Known Exploited Vulnerabilities catalog.
 Refreshed via `tools/refresh-cve-metadata.py`.
 
-**13 of 41 modules cover KEV-listed CVEs.**
+**14 of 41 modules cover KEV-listed CVEs.**
 
 ## In KEV (prioritize patching)
 
@@ -23,6 +23,7 @@ Refreshed via `tools/refresh-cve-metadata.py`.
 | CVE-2021-22555 | 2025-10-06 | CWE-787 | `netfilter_xtcompat_cve_2021_22555` |
 | CVE-2018-14634 | 2026-01-26 | CWE-190 | `mutagen_astronomy_cve_2018_14634` |
 | CVE-2022-0492 | 2026-06-02 | CWE-287 | `cgroup_release_agent_cve_2022_0492` |
+| CVE-2026-46300 | 2026-10-28 | CWE-787 | `fragnesia_cve_2026_46300` |
 
 ## Not in KEV
 
@@ -53,10 +54,9 @@ and are technically reachable. "Not in KEV" is not the same as
 | CVE-2026-23111 | CWE-416 | `nft_catchall_cve_2026_23111` |
 | CVE-2026-31635 | CWE-130 | `dirtydecrypt_cve_2026_31635` |
 | CVE-2026-41651 | CWE-367 | `pack2theroot_cve_2026_41651` |
-| CVE-2026-43494 | ? | `pintheft_cve_2026_43494` |
+| CVE-2026-43494 | CWE-415 | `pintheft_cve_2026_43494` |
 | CVE-2026-43499 | CWE-416 | `ghostlock_cve_2026_43499` |
 | CVE-2026-46242 | CWE-416 | `bad_epoll_cve_2026_46242` |
 | CVE-2026-46243 | CWE-20 | `cifswitch_cve_2026_46243` |
-| CVE-2026-46300 | CWE-787 | `fragnesia_cve_2026_46300` |
 | CVE-2026-46333 | CWE-269 | `ptrace_pidfd_cve_2026_46333` |
-| CVE-2026-64600 | ? | `refluxfs_cve_2026_64600` |
+| CVE-2026-64600 | CWE-362 | `refluxfs_cve_2026_64600` |

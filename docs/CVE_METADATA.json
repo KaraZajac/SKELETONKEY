@@ -308,7 +308,7 @@
   {
     "cve": "CVE-2026-43494",
     "module_dir": "pintheft_cve_2026_43494",
-    "cwe": null,
+    "cwe": "CWE-415",
     "attack_technique": "T1068",
     "attack_subtechnique": null,
     "in_kev": false,
@@ -347,8 +347,8 @@
     "cwe": "CWE-787",
     "attack_technique": "T1068",
     "attack_subtechnique": null,
-    "in_kev": false,
-    "kev_date_added": ""
+    "in_kev": true,
+    "kev_date_added": "2026-10-28"
   },
   {
     "cve": "CVE-2026-46333",
@@ -362,7 +362,7 @@
   {
     "cve": "CVE-2026-64600",
     "module_dir": "refluxfs_cve_2026_64600",
-    "cwe": null,
+    "cwe": "CWE-362",
     "attack_technique": "T1068",
     "attack_subtechnique": null,
     "in_kev": false,
