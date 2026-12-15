@@ -334,6 +334,10 @@ VM-verified). Rationale in
 See [`ROADMAP.md`](ROADMAP.md) for the next planned modules and
 infrastructure work.
 
+## Community
+
+Questions and ideas are welcome in this project's thread in [The Abyss](https://discord.gg/TGh8Ww2acj), my Discord server for cybersecurity, geopolitics, elections and privacy.
+
 ## Contributing
 
 PRs welcome for: kernel offsets (run `--dump-offsets` on a target
